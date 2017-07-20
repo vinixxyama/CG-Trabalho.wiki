@@ -1,9 +1,9 @@
 # **Trabalho final da Materia Computação Grafica - UFscar Campus Sorocaba.**
 
-Esse trabalho foi orientado pelo Professor Mario Lizier e tem como objetivo desenvolver um jogo de basquete, Foi desenvolvido pelos Alunos:
-Vinicius Yamamoto
-Caio Bonafé Cacuro
-Thales Chagas
+Esse trabalho foi orientado pelo Professor Mario Lizier e tem como objetivo desenvolver um jogo de basquete, Foi desenvolvido pelos Alunos:<br/>
+Vinicius Yamamoto<br/>
+Caio Bonafé Cacuro<br/>
+Thales Chagas<br/>
 
 Ele foi feito em 5 fases incrementais contendo:
 * Dois objetos carregados de arquivos
