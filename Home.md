@@ -1,4 +1,4 @@
-# **Trabalho final da Materia Computação Grafica - UFscar Campus Sorocaba.**
+# **Trabalho final da Matéria Computação Grafica - UFSCar Campus Sorocaba.**
 
 Esse trabalho foi orientado pelo Professor Mario Lizier e tem como objetivo desenvolver um jogo de basquete, Foi desenvolvido pelos Alunos:<br/>
 Vinicius Yamamoto<br/>
@@ -34,7 +34,7 @@ Abra o app e clique em "Choose Directory".<br />
 [[http://imgur.com/tIfViDu]]<br/>
 
 Após clicar, escolha o diretório onde está o arquivo index.html.<br />
-![Alt text](/readme_images/folder2.jpg?raw=true)<br/>
+![Alt text](http://imgur.com/IylK2GN)<br/>
 
 O app vai gerar um http, clique nele.<br />
 ![Alt text](/readme_images/folder3.jpg?raw=true)<br/>
