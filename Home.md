@@ -19,7 +19,7 @@ Ele foi feito em 5 fases incrementais contendo:
 * Sistema simples de pontos.
 
 ## Apresentação
-Nosso trabalho foi o desenvolvimento de um jogo simples de basquete, cujo objetivo é acertar a cesta, a cada cesta certa o jogador ganha 1 ponto.
+Nosso trabalho foi o desenvolvimento de um jogo simples de basquete, cujo objetivo é acertar a cesta, a cada cesta certa o jogador ganha 1 ponto, o jogador pode movimentar a bola livremente e arremessar de onde ele quiser da quadra, ele pode ou não acertar dependendo de onde arremessar.
 
 ### Manual de como executar/jogar
 Para executar o código:
@@ -48,7 +48,7 @@ Ao realizar um arremesso a câmera1 muda para a câmera2 nessa câmera é possí
 * **Dois movimentos distintos:** A bola gira quando arremessada enquanto se movimenta pra cesta, também temos o movimento dela para posicionamento pelo jogador antes do arremesso.
 * **Uma curva de bézier:** aplicamos a curva na bola de basquete.
 * **Textura em algum modelo obj:** Todos os objetos tem textura.
-* **Textura em algum objeto simples:** todas as formas simples tem textura.
+* **Textura em algum objeto simples:** Todas as formas simples tem textura.
 * **Shader próprio com cálculo de iluminação próprio (em shader próprio):** Nosso banco tem shader próprio.
 * **Duas posições distintas de câmeras:** Temos duas câmeras, uma olhando para a bola que se movimenta de acordo com a bola, e outra para quando realizamos o arremesso para termos uma visão mais panorâmica da bola em movimento.
 * **Alguma iteração do usuário (teclado ou mouse):** temos o movimento da bola, alternar câmeras , arremesso da bola.
@@ -56,10 +56,10 @@ Ao realizar um arremesso a câmera1 muda para a câmera2 nessa câmera é possí
 
 ## Descrição das funcionalidades extras implementadas e possíveis continuações futuras
 ### Extras:
-Sistema de pontos.
+Sistema de pontos, cada cesta acertada conta 1 ponto.
 
 ### Continuações futuras:
-Colocar mais obstaculos como outra bola para atrapalhar a arremessada, Tempo para fazer o máximo de pontos possíveis, outros modos de jogo.
+Colocar mais obstáculos como outra bola para atrapalhar a arremessada, Tempo para fazer o máximo de pontos possíveis, outros modos de jogo.
 
 
 
