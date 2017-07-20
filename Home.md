@@ -25,7 +25,10 @@ Ele foi feito em 5 fases incrementais contendo:
 ## Apresentação
 Nosso trabalho foi o desenvolvimento de um jogo simples de basquete, cujo objetivo é acertar a cesta, a cada cesta certa o jogador ganha 1 ponto, o jogador pode movimentar a bola livremente e arremessar de onde ele quiser da quadra, ele pode ou não acertar dependendo de onde arremessar.
 
-### Manual de como executar/jogar
+## Descrição do desenvolvimento do projeto
+Para o desenvolvimento desse projeto usamos o Three.js, tivemos dificuldade no uso dele no começo do projeto, mas com o tempo se tornou um pouco mais rápido e fácil o uso, a divisão de tarefas foi feita com cada um fazendo uma parte de cada fase e commitando essas parte pelo github.
+
+## Manual de como executar/jogar
 Para executar o código:
 Instalar "Web Service For Chrome" no link:<br/>
 https://chrome.google.com/webstore/detail/web-server-for-chrome/ofhbbkphhbklhfoeikjpcbhemlocgigb
@@ -42,10 +45,10 @@ O app vai gerar um http, clique nele.<br />
 Em seguida clique em 'index.html'.<br/>
 [[http://imgur.com/tIfViDu]]<br />
 
-O jogador pode ajeitar a posição da bola movimentando ela com as teclas A(esquerda), D(Direita), W(para frente), S(para trás), é possível também ajeitar um pouco a câmera para melhor visualizar a cesta com o movimento da bola com as teclas Q(Esquerda) e E(direita), quando o jogador estiver numa posição que ele ache boa ele pode arremessar a bola utilizando a tecla X(arremesso), para resetar a bola para tentar um novo arremesso o jogador deve apertar Space(reseta), Se ele quiser retornar ao ponto inicial do jogo apertando a tecla 2(retorna ao ponto inicial).
-Ao realizar um arremesso a câmera1 muda para a câmera2 nessa câmera é possível movimenta-la apertando o botão esquerdo do mouse e girando ela, e com o scroll do mouse dar zoomin e zoomout.
+O jogador pode ajeitar a posição da bola movimentando ela com as teclas A(esquerda), D(Direita), W(para frente), S(para trás), é possível também ajeitar um pouco a câmera para melhor visualizar a cesta com o movimento da bola com as teclas Q(Esquerda) e E(direita), quando o jogador estiver numa posição que ele ache boa ele pode arremessar a bola utilizando a tecla X(arremesso), para resetar a bola para tentar um novo arremesso o jogador deve apertar Space(reseta), ele pode retornar a bola ao ponto inicial apertando a tecla 0(retorna ao ponto inicial), Ele pode alternar o uso da câmera apertando os botões 1(câmera 1) e 2(câmera 2)
+Ao realizar um arremesso a câmera1 muda para a câmera2 nessa câmera2 é possível movimenta-la apertando o botão esquerdo do mouse e girando ela, e com o scroll do mouse dar zoomin e zoomout.
 
-### Descrição e indicação dos requisitos atendidos
+## Descrição e indicação dos requisitos atendidos
 * **Dois objetos carregados de arquivos:** Temos a bola, a cesta e o banco carregados de arquivos.
 * **Uma forma simples:** A quadra em si é uma forma simples com textura, temos também uma placa com o nome dos integrantes do grupo e 
 * **Cinco objetos no total:** A bola, A cesta, A quadra, Um banco, Placa com nome dos integrantes.
@@ -59,11 +62,8 @@ Ao realizar um arremesso a câmera1 muda para a câmera2 nessa câmera é possí
 * **Um objeto articulado (uso movimento relativo):** A câmera se movimenta de acordo com a bola.
 
 ## Descrição das funcionalidades extras implementadas e possíveis continuações futuras
-### Extras:
+**Extras:**
 Sistema de pontos, cada cesta acertada conta 1 ponto.
 
-### Continuações futuras:
+**Continuações futuras:**
 Colocar mais obstáculos como outra bola para atrapalhar a arremessada, Tempo para fazer o máximo de pontos possíveis, outros modos de jogo.
-
-
-
