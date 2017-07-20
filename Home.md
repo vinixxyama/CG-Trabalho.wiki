@@ -34,7 +34,7 @@ Abra o app e clique em "Choose Directory".<br />
 [[http://imgur.com/tIfViDu]]<br/>
 
 Após clicar, escolha o diretório onde está o arquivo index.html.<br />
-![Alt text](http://imgur.com/IylK2GN)<br/>
+![[http://imgur.com/IylK2GN]]<br/>
 
 O app vai gerar um http, clique nele.<br />
 ![Alt text](/readme_images/folder3.jpg?raw=true)<br/>
