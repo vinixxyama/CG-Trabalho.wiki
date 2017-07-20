@@ -29,7 +29,7 @@ Nosso trabalho foi o desenvolvimento de um jogo simples de basquete, cujo objeti
 Para o desenvolvimento desse projeto usamos o Three.js, tivemos dificuldade no uso dele no começo do projeto, mas com o tempo se tornou um pouco mais rápido e fácil o uso, a divisão de tarefas foi feita com cada um fazendo uma parte de cada fase e commitando essas parte pelo github.
 
 ## Manual de como executar/jogar
-**Para executar o código:**
+**Executando o codigo**<br/>
 Instalar "Web Service For Chrome" no link:<br/>
 https://chrome.google.com/webstore/detail/web-server-for-chrome/ofhbbkphhbklhfoeikjpcbhemlocgigb
 
