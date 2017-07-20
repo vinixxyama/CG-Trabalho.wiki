@@ -31,16 +31,16 @@ Instalar "Web Service For Chrome" no link:<br/>
 https://chrome.google.com/webstore/detail/web-server-for-chrome/ofhbbkphhbklhfoeikjpcbhemlocgigb
 
 Abra o app e clique em "Choose Directory".<br />
-[[http://imgur.com/tIfViDu]]<br/>
+[[http://imgur.com/XD5CW5P]]<br/>
 
 Após clicar, escolha o diretório onde está o arquivo index.html.<br />
-![[http://imgur.com/IylK2GN]]<br/>
+[[http://imgur.com/IylK2GN]]<br/>
 
 O app vai gerar um http, clique nele.<br />
-![Alt text](/readme_images/folder3.jpg?raw=true)<br/>
+[[http://imgur.com/PQVytjL]]<br/>
 
 Em seguida clique em 'index.html'.<br/>
-![Alt text](/readme_images/folder4.jpg?raw=true)<br />
+[[http://imgur.com/tIfViDu]]<br />
 
 O jogador pode ajeitar a posição da bola movimentando ela com as teclas A(esquerda), D(Direita), W(para frente), S(para trás), é possível também ajeitar um pouco a câmera para melhor visualizar a cesta com o movimento da bola com as teclas Q(Esquerda) e E(direita), quando o jogador estiver numa posição que ele ache boa ele pode arremessar a bola utilizando a tecla X(arremesso), para resetar a bola para tentar um novo arremesso o jogador deve apertar Space(reseta), Se ele quiser retornar ao ponto inicial do jogo apertando a tecla 2(retorna ao ponto inicial).
 Ao realizar um arremesso a câmera1 muda para a câmera2 nessa câmera é possível movimenta-la apertando o botão esquerdo do mouse e girando ela, e com o scroll do mouse dar zoomin e zoomout.
