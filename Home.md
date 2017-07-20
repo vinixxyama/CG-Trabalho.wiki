@@ -42,7 +42,7 @@ O jogador pode ajeitar a posição da bola movimentando ela com as teclas A(esqu
 Ao realizar um arremesso a câmera1 muda para a câmera2 nessa câmera é possível movimenta-la apertando o botão esquerdo do mouse e girando ela, e com o scroll do mouse dar zoomin e zoomout.
 
 ### Descrição e indicação dos requisitos atendidos
-*** Dois objetos carregados de arquivos:**Temos a bola, a cesta e o banco carregados de arquivos.
+* **Dois objetos carregados de arquivos:**Temos a bola, a cesta e o banco carregados de arquivos.
 *** Uma forma simples:** A quadra em si é uma forma simples com textura, temos também uma placa com o nome dos integrantes do grupo e 
 *** Cinco objetos no total**: A bola, A cesta, A quadra, Um banco, Placa com nome dos integrantes.
 *** Dois movimentos distintos:** A bola gira quando arremessada enquanto se movimenta pra cesta, também temos o movimento dela para posicionamento pelo jogador antes do arremesso.
