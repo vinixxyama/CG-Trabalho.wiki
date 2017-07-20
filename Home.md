@@ -26,7 +26,7 @@ Ele foi feito em 5 fases incrementais contendo:
 Nosso trabalho foi o desenvolvimento de um jogo simples de basquete, cujo objetivo é acertar a cesta, a cada cesta certa o jogador ganha 1 ponto, o jogador pode movimentar a bola livremente e arremessar de onde ele quiser da quadra, ele pode ou não acertar dependendo de onde arremessar.
 
 ## Descrição do desenvolvimento do projeto
-Para o desenvolvimento desse projeto usamos o Three.js, tivemos dificuldade no uso dele no começo do projeto, mas com o tempo se tornou um pouco mais rápido e fácil o uso, a divisão de tarefas foi feita com cada um fazendo uma parte de cada fase e commitando essas parte pelo github.
+Para o desenvolvimento desse projeto usamos o Three.js, tivemos dificuldade no uso dele no começo do projeto, mas com o tempo se tornou um pouco mais rápido e fácil o uso, a divisão de tarefas foi feita com cada um fazendo uma parte de cada fase e commitando essas parte pelo github, outra dificuldade foi otimizar o trabalho, ele demora para carregar algumas texturas e fica lento após um tempo executando.
 
 ## Manual de como executar/jogar
 **Executando o codigo**<br/>
