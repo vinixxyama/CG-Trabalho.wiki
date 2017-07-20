@@ -43,16 +43,16 @@ Ao realizar um arremesso a câmera1 muda para a câmera2 nessa câmera é possí
 
 ### Descrição e indicação dos requisitos atendidos
 * **Dois objetos carregados de arquivos:**Temos a bola, a cesta e o banco carregados de arquivos.
-*** Uma forma simples:** A quadra em si é uma forma simples com textura, temos também uma placa com o nome dos integrantes do grupo e 
-*** Cinco objetos no total**: A bola, A cesta, A quadra, Um banco, Placa com nome dos integrantes.
-*** Dois movimentos distintos:** A bola gira quando arremessada enquanto se movimenta pra cesta, também temos o movimento dela para posicionamento pelo jogador antes do arremesso.
-*** Uma curva de bézier:** aplicamos a curva na bola de basquete.
-*** Textura em algum modelo obj:** Todos os objetos tem textura.
-*** Textura em algum objeto simples:** todas as formas simples tem textura.
-*** Shader próprio com cálculo de iluminação próprio (em shader próprio):** Nosso banco tem shader próprio.
-*** Duas posições distintas de câmeras:** Temos duas câmeras, uma olhando para a bola que se movimenta de acordo com a bola, e outra para quando realizamos o arremesso para termos uma visão mais panorâmica da bola em movimento.
-*** Alguma iteração do usuário (teclado ou mouse):** temos o movimento da bola, alternar câmeras , arremesso da bola.
-*** Um objeto articulado (uso movimento relativo):** A câmera se movimenta de acordo com a bola.
+* **Uma forma simples:** A quadra em si é uma forma simples com textura, temos também uma placa com o nome dos integrantes do grupo e 
+* **Cinco objetos no total**: A bola, A cesta, A quadra, Um banco, Placa com nome dos integrantes.
+* **Dois movimentos distintos:** A bola gira quando arremessada enquanto se movimenta pra cesta, também temos o movimento dela para posicionamento pelo jogador antes do arremesso.
+* **Uma curva de bézier:** aplicamos a curva na bola de basquete.
+* **Textura em algum modelo obj:** Todos os objetos tem textura.
+* **Textura em algum objeto simples:** todas as formas simples tem textura.
+* **Shader próprio com cálculo de iluminação próprio (em shader próprio):** Nosso banco tem shader próprio.
+* **Duas posições distintas de câmeras:** Temos duas câmeras, uma olhando para a bola que se movimenta de acordo com a bola, e outra para quando realizamos o arremesso para termos uma visão mais panorâmica da bola em movimento.
+* **Alguma iteração do usuário (teclado ou mouse):** temos o movimento da bola, alternar câmeras , arremesso da bola.
+* **Um objeto articulado (uso movimento relativo):** A câmera se movimenta de acordo com a bola.
 
 ## Descrição das funcionalidades extras implementadas e possíveis continuações futuras
 ### Extras:
